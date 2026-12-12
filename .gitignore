@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 .env
 *.zip
+.env.*
+/results/
+*.pt
+*.pth
+*.safetensors
